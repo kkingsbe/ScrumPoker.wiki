@@ -1,3 +1,2 @@
 We are using a website for client side interaction. The website will have buttons, entry boxes, and visual elements all controlled by CSS while also utilize JQuery for making HTTP GET and POST requests to interact with a Java Servlet backend.
-
-<div style="width: 640px; height: 480px; margin: 10px; position: relative;"><iframe allowfullscreen frameborder="0" style="width:640px; height:480px" src="https://www.lucidchart.com/documents/embeddedchart/59bd4608-e4a4-417b-a139-491f85dff744" id="Qin4lpVFiVc_"></iframe></div>
+![](https://user-images.githubusercontent.com/22225021/54714029-66f9d400-4b26-11e9-8fac-5e0ba315bb2c.png)
