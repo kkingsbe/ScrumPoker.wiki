@@ -1,2 +1,2 @@
 We are using a website for client side interaction. The website will have buttons, entry boxes, and visual elements all controlled by CSS while also utilize JQuery for making HTTP GET and POST requests to interact with a Java Servlet backend.
-![](https://user-images.githubusercontent.com/22225021/54714029-66f9d400-4b26-11e9-8fac-5e0ba315bb2c.png)
+![oof](https://user-images.githubusercontent.com/22225021/54774087-5195b000-4be1-11e9-9bcc-2e24b2a6bc48.png)
