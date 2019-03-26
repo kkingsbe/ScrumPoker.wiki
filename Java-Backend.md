@@ -1,1 +1,0 @@
-[Link to repo](https://github.com/kkingsbe/ScrumPokerTomcatJava)
